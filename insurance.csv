@@ -1,0 +1,1339 @@
+Age,Sex,BMI,Children,Smoker,Diabetes,City Tier,Charges (INR)
+19,female,27.9,0,yes,No,Tier 2,"9,360"
+18,male,33.77,1,no,No,Tier 3,"5,610"
+28,male,33,3,no,No,Tier 3,"8,304"
+33,male,22.705,0,no,No,Tier 2,"10,806"
+32,male,28.88,0,no,No,Tier 1,"11,948"
+31,female,25.74,0,no,No,Tier 1,"11,488"
+46,female,33.44,1,no,No,Tier 1,"22,760"
+37,female,27.74,3,no,No,Tier 3,"10,745"
+37,male,29.83,2,no,No,Tier 3,"10,745"
+60,female,25.84,0,no,No,Tier 3,"26,483"
+25,male,26.22,0,no,No,Tier 1,"9,080"
+62,female,26.29,0,yes,No,Tier 3,"42,967"
+23,male,34.4,0,no,No,Tier 3,"6,826"
+56,female,39.82,0,no,No,Tier 1,"33,690"
+27,male,42.13,0,yes,Type 2,Tier 1,"22,686"
+19,male,24.6,1,no,No,Tier 1,"7,176"
+52,female,30.78,1,no,No,Tier 2,"25,042"
+23,male,23.845,0,no,No,Tier 2,"7,300"
+56,male,40.3,0,no,No,Tier 2,"29,296"
+30,male,35.3,0,yes,No,Tier 2,"15,850"
+60,female,36.005,0,no,No,Tier 3,"29,131"
+30,female,32.4,1,no,No,Tier 1,"12,152"
+18,male,34.1,0,no,No,Tier 2,"6,600"
+34,female,31.92,1,yes,No,Tier 2,"18,543"
+37,male,28.025,2,no,No,Tier 2,"12,641"
+59,female,27.72,3,no,Type 2,Tier 3,"35,651"
+63,female,23.085,0,no,No,Tier 1,"40,304"
+55,female,32.775,2,no,Type 2,Tier 2,"39,437"
+23,male,17.385,1,no,No,Tier 2,"7,300"
+31,male,36.3,2,yes,No,Tier 1,"18,957"
+22,male,35.6,0,yes,No,Tier 3,"9,845"
+18,female,26.315,0,no,No,Tier 1,"6,900"
+19,female,28.6,5,no,No,Tier 1,"7,176"
+63,male,28.31,0,no,No,Tier 3,"29,790"
+28,male,36.4,1,yes,No,Tier 3,"12,456"
+19,male,20.425,0,no,No,Tier 3,"5,304"
+62,female,32.965,3,no,Type 2,Tier 2,"51,897"
+26,male,20.8,0,no,No,Tier 1,"9,443"
+35,male,36.67,1,yes,Type 2,Tier 3,"22,948"
+60,male,39.9,0,yes,No,Tier 2,"51,409"
+24,female,26.6,0,no,No,Tier 1,"8,731"
+31,female,36.63,2,no,No,Tier 2,"10,989"
+41,male,21.78,1,no,No,Tier 1,"17,006"
+37,female,30.8,2,no,Type 2,Tier 3,"16,547"
+38,male,37.05,1,no,No,Tier 2,"14,461"
+55,male,37.3,0,no,No,Tier 3,"23,944"
+18,female,38.665,2,no,No,Tier 2,"6,600"
+28,female,34.77,0,no,Type 2,Tier 2,"13,677"
+60,female,24.53,0,no,No,Tier 2,"31,157"
+36,male,35.2,1,yes,Type 1,Tier 1,"34,595"
+18,female,35.625,0,no,Type 2,Tier 3,"7,854"
+21,female,33.63,2,no,Type 2,Tier 3,"8,835"
+48,male,28,1,yes,Type 2,Tier 3,"34,737"
+36,male,34.43,0,yes,No,Tier 3,"17,048"
+40,female,28.69,3,no,No,Tier 2,"14,220"
+58,male,36.955,2,yes,No,Tier 3,"40,400"
+58,female,31.825,2,no,No,Tier 1,"36,440"
+18,male,31.68,2,yes,No,Tier 1,"11,385"
+53,female,22.88,1,yes,No,Tier 1,"40,842"
+34,female,37.335,2,no,Type 2,Tier 2,"17,306"
+43,male,27.36,3,no,No,Tier 2,"15,995"
+25,male,33.66,4,no,No,Tier 2,"8,685"
+64,male,24.7,1,no,No,Tier 3,"30,982"
+28,female,25.935,1,no,No,Tier 2,"8,881"
+20,female,22.42,0,yes,No,Tier 2,"9,734"
+19,female,28.9,0,no,No,Tier 2,"6,240"
+61,female,39.1,2,no,No,Tier 1,"40,989"
+40,male,26.315,1,no,No,Tier 3,"12,087"
+40,female,36.19,0,no,Type 2,Tier 1,"25,183"
+28,male,23.98,3,yes,Type 2,Tier 3,"15,853"
+27,female,24.75,0,yes,No,Tier 3,"10,888"
+31,male,28.5,5,no,No,Tier 1,"11,488"
+53,female,28.1,3,no,No,Tier 1,"27,229"
+58,male,32.01,1,no,No,Tier 3,"26,934"
+44,male,27.4,2,no,No,Tier 3,"14,140"
+57,male,34.01,0,no,Type 2,Tier 3,"36,257"
+29,female,29.59,1,no,Type 1,Tier 3,"11,777"
+21,male,35.53,0,no,Type 2,Tier 1,"11,953"
+22,female,39.805,0,no,Type 1,Tier 2,"11,582"
+41,female,32.965,0,no,Type 2,Tier 1,"26,190"
+31,male,26.885,1,no,No,Tier 3,"8,492"
+45,female,38.285,0,no,No,Tier 3,"16,176"
+22,male,37.62,1,yes,No,Tier 2,"11,582"
+48,female,41.23,4,no,No,Tier 1,"24,617"
+37,female,34.8,2,yes,Type 2,Tier 2,"29,201"
+45,male,22.895,2,yes,No,Tier 2,"25,950"
+57,female,31.16,0,yes,Type 2,Tier 3,"54,386"
+56,female,27.2,0,no,Type 2,Tier 3,"31,693"
+46,female,27.74,0,no,Type 2,Tier 3,"21,411"
+55,female,26.98,0,no,No,Tier 2,"25,609"
+21,female,39.49,0,no,No,Tier 1,"8,538"
+53,female,24.795,1,no,Type 2,Tier 3,"28,175"
+59,male,29.83,3,yes,No,Tier 3,"38,197"
+35,male,34.77,2,no,Type 2,Tier 2,"17,999"
+64,female,31.3,2,yes,No,Tier 3,"51,120"
+28,female,37.62,1,no,No,Tier 2,"9,770"
+54,female,30.8,3,no,Type 2,Tier 2,"37,920"
+55,male,38.28,0,no,Type 2,Tier 2,"39,437"
+56,male,19.95,0,yes,No,Tier 1,"45,941"
+38,male,19.3,0,yes,No,Tier 1,"22,678"
+41,female,31.6,0,no,Type 2,Tier 1,26190
+30,male,25.46,0,no,No,Tier 3,8165
+18,female,30.115,0,no,No,Tier 2,6600
+61,female,29.92,3,yes,No,Tier 2,48604
+34,female,27.5,1,no,No,Tier 3,9552
+20,male,28.025,1,yes,No,Tier 1,11194
+19,female,28.4,1,no,No,Tier 2,6240
+26,male,30.875,2,no,No,Tier 3,7678
+29,male,27.94,0,no,No,Tier 1,10623
+63,male,35.09,0,yes,Type 2,Tier 1,93103
+54,male,33.63,1,no,Type 2,Tier 2,37920
+55,female,29.7,2,no,Type 2,Tier 1,41230
+37,male,30.8,0,no,No,Tier 3,11819
+21,female,35.72,0,no,No,Tier 3,6310
+52,male,32.205,3,no,Type 2,Tier 3,29800
+60,male,28.595,0,no,No,Tier 3,26483
+58,male,49.06,0,no,No,Tier 3,26934
+29,female,27.94,1,yes,No,Tier 1,15933
+49,female,27.17,0,no,No,Tier 3,17203
+37,female,23.37,2,no,No,Tier 2,12641
+44,male,37.1,2,no,No,Tier 3,15553
+18,male,23.75,0,no,No,Tier 3,5100
+20,female,28.975,0,no,No,Tier 2,6490
+44,male,31.35,1,yes,No,Tier 1,31564
+47,female,33.915,3,no,No,Tier 1,23670
+26,female,28.785,0,no,No,Tier 2,8211
+19,female,28.3,0,yes,No,Tier 3,7956
+52,female,37.4,0,no,Type 2,Tier 3,29800
+32,female,17.765,2,yes,No,Tier 1,17923
+38,male,34.7,2,no,Type 2,Tier 2,20246
+59,female,26.505,0,no,Type 2,Tier 2,41942
+61,female,22.04,0,no,Type 2,Tier 1,52169
+53,female,35.9,2,no,No,Tier 1,29951
+19,male,25.555,0,no,No,Tier 2,6240
+20,female,28.785,0,no,No,Tier 3,5516
+22,female,28.05,0,no,No,Tier 2,7019
+19,male,34.1,0,no,Type 2,Tier 2,9610
+22,male,25.175,0,no,No,Tier 3,5966
+54,female,31.9,3,no,Type 2,Tier 2,37920
+22,female,36,0,no,No,Tier 3,6563
+34,male,22.42,2,no,No,Tier 3,9552
+26,male,32.49,1,no,No,Tier 2,9033
+34,male,25.3,2,yes,Type 2,Tier 2,23600
+29,male,29.735,2,no,No,Tier 2,9237
+30,male,28.69,3,yes,No,Tier 2,14409
+29,female,38.83,3,no,No,Tier 1,11684
+46,male,30.495,3,yes,Type 2,Tier 3,35328
+51,female,37.73,1,no,Type 2,Tier 2,33711
+53,female,37.43,1,no,Type 2,Tier 1,41931
+19,male,28.4,1,no,No,Tier 2,6240
+35,male,24.13,1,no,No,Tier 3,9934
+48,male,29.7,0,no,No,Tier 1,22379
+32,female,37.145,3,no,Type 2,Tier 1,18401
+42,female,23.37,0,yes,No,Tier 2,23070
+40,female,25.46,1,no,No,Tier 3,12087
+44,male,39.52,0,no,Type 2,Tier 1,29461
+48,male,24.42,0,yes,No,Tier 3,24812
+18,male,25.175,0,yes,Type 2,Tier 3,10710
+30,male,35.53,0,yes,No,Tier 1,18228
+50,female,27.83,3,no,No,Tier 3,17891
+42,female,26.6,0,yes,No,Tier 2,23070
+18,female,36.85,0,yes,No,Tier 3,8415
+54,male,39.6,1,no,No,Tier 3,23023
+32,female,29.8,2,no,No,Tier 2,10390
+37,male,29.64,0,no,No,Tier 1,14537
+47,male,28.215,4,no,Type 2,Tier 3,22267
+20,female,37,5,no,Type 2,Tier 2,9994
+32,female,33.155,3,no,No,Tier 1,13143
+19,female,31.825,1,no,No,Tier 1,7894
+27,male,18.905,3,no,No,Tier 2,8540
+63,male,41.47,0,no,No,Tier 3,32769
+49,male,30.3,0,no,Type 2,Tier 1,35843
+18,male,15.96,0,no,No,Tier 2,6000
+35,female,34.8,1,no,Type 2,Tier 1,20699
+24,female,33.345,0,no,No,Tier 3,7098
+63,female,37.7,0,yes,Type 2,Tier 1,93103
+38,male,27.835,2,no,No,Tier 3,11175
+54,male,29.2,1,no,Type 2,Tier 2,34473
+46,female,28.9,2,no,Type 2,Tier 3,21411
+41,female,33.155,3,no,No,Tier 1,18707
+58,male,28.595,0,no,No,Tier 2,28806
+18,female,38.28,0,no,No,Tier 1,7590
+22,male,19.95,3,no,No,Tier 3,5966
+44,female,26.41,0,no,No,Tier 3,14140
+44,male,30.69,2,no,No,Tier 2,18298
+36,male,41.895,3,yes,No,Tier 3,17048
+26,female,29.92,2,no,No,Tier 3,6979
+30,female,30.9,3,no,No,Tier 2,10567
+41,female,32.2,1,no,No,Tier 2,16267
+29,female,32.11,2,no,No,Tier 1,11684
+61,male,31.57,0,no,Type 2,Tier 1,57386
+36,female,26.2,0,no,No,Tier 3,10332
+25,male,25.74,0,no,No,Tier 3,6712
+56,female,26.6,1,no,No,Tier 3,22638
+18,male,34.43,0,no,Type 2,Tier 2,9240
+19,male,30.59,0,no,Type 2,Tier 2,9610
+39,female,32.8,0,no,No,Tier 3,12784
+45,female,28.6,2,no,No,Tier 3,14705
+51,female,18.05,0,no,Type 2,Tier 3,26049
+64,female,39.33,0,no,No,Tier 3,34080
+19,female,32.11,0,no,No,Tier 3,5834
+48,female,32.23,1,no,Type 2,Tier 1,34464
+60,female,24.035,0,no,No,Tier 1,35831
+27,female,36.08,0,yes,No,Tier 3,11977
+46,male,22.3,0,no,No,Tier 3,15293
+28,female,28.88,1,no,No,Tier 1,10213
+59,male,26.4,0,no,Type 2,Tier 1,48233
+35,male,27.74,2,yes,Type 2,Tier 3,20862
+63,female,31.8,0,no,Type 2,Tier 1,62068
+40,male,41.23,1,no,Type 2,Tier 1,25183
+20,male,33,1,no,No,Tier 2,7139
+40,male,30.875,4,no,Type 2,Tier 3,18613
+24,male,28.5,2,no,No,Tier 3,6453
+34,female,26.73,1,no,No,Tier 1,12924
+45,female,30.9,2,no,No,Tier 3,16176
+41,female,37.1,2,no,Type 2,Tier 1,26190
+53,female,26.6,0,no,No,Tier 2,23677
+27,male,23.1,0,no,No,Tier 3,7259
+26,female,29.92,1,no,No,Tier 3,6979
+24,female,23.21,0,no,No,Tier 3,6453
+34,female,33.7,1,no,Type 2,Tier 3,14710
+53,female,33.25,0,no,No,Tier 2,26044
+32,male,30.8,3,no,No,Tier 1,13143
+19,male,34.8,0,yes,Type 2,Tier 2,14414
+42,male,24.64,0,yes,No,Tier 2,23070
+55,male,33.88,3,no,No,Tier 1,32394
+28,male,38.06,0,no,No,Tier 3,8304
+58,female,41.91,0,no,Type 2,Tier 2,44361
+41,female,31.635,1,no,No,Tier 3,13827
+47,male,25.46,2,no,Type 2,Tier 3,22267
+42,female,36.195,1,no,No,Tier 3,14380
+59,female,27.83,3,no,No,Tier 2,29958
+19,female,17.8,0,no,No,Tier 2,6240
+59,male,27.5,1,no,Type 2,Tier 2,41942
+39,male,24.51,2,no,No,Tier 1,15724
+40,female,22.22,2,yes,No,Tier 3,18130
+18,female,26.73,0,no,No,Tier 2,6000
+31,male,38.39,2,no,No,Tier 1,12637
+19,male,29.07,0,yes,No,Tier 3,7956
+44,male,38.06,1,no,No,Tier 1,21043
+23,female,36.67,2,yes,No,Tier 3,10238
+33,female,22.135,1,no,Type 2,Tier 3,12859
+55,female,26.8,1,no,Type 2,Tier 3,30474
+40,male,35.3,3,no,No,Tier 2,15641
+63,female,27.74,0,yes,No,Tier 1,60457
+54,male,30.02,0,no,Type 2,Tier 3,32232
+60,female,38.06,0,no,Type 2,Tier 2,47981
+24,male,35.86,0,no,No,Tier 3,7098
+19,male,20.9,1,no,No,Tier 3,5304
+29,male,28.975,1,no,No,Tier 3,7851
+18,male,17.29,2,yes,No,Tier 2,9000
+63,female,32.2,2,yes,Type 2,Tier 2,80959
+54,male,34.21,2,yes,Type 2,Tier 3,48349
+27,male,30.3,3,no,No,Tier 2,9394
+50,male,31.825,0,yes,No,Tier 1,39940
+55,female,25.365,3,no,No,Tier 2,25609
+56,male,33.63,0,yes,Type 2,Tier 3,52294
+38,female,40.15,0,no,Type 2,Tier 3,17209
+51,male,24.415,4,no,No,Tier 2,21890
+19,male,31.92,0,yes,Type 1,Tier 1,17761
+58,female,25.2,0,no,No,Tier 3,24485
+20,female,26.84,1,yes,Type 2,Tier 3,11584
+52,male,24.32,3,yes,Type 2,Tier 1,54979
+19,male,36.955,0,yes,No,Tier 2,10296
+53,female,38.06,3,no,Type 2,Tier 3,30993
+46,male,42.35,3,yes,Type 1,Tier 3,37851
+40,male,19.8,1,yes,No,Tier 3,18130
+59,female,32.395,3,no,Type 2,Tier 3,39216
+45,male,30.2,1,no,Type 2,Tier 2,26642
+49,male,25.84,1,no,No,Tier 2,20239
+18,male,29.37,1,no,No,Tier 3,5100
+50,male,34.2,2,yes,Type 2,Tier 3,41329
+41,male,37.05,2,no,Type 2,Tier 3,19358
+50,male,27.455,1,no,Type 2,Tier 3,25048
+25,male,27.55,0,no,Type 2,Tier 2,11054
+47,female,26.6,2,no,Type 1,Tier 2,28068
+19,male,20.615,2,no,No,Tier 3,5304
+22,female,24.3,0,no,No,Tier 3,5966
+59,male,31.79,2,no,Type 2,Tier 3,39216
+51,female,21.56,1,no,No,Tier 3,18606
+40,female,28.12,1,yes,No,Tier 3,18130
+54,male,40.565,3,yes,Type 2,Tier 2,56881
+30,male,27.645,1,no,No,Tier 2,9606
+55,female,32.395,1,no,Type 2,Tier 1,45353
+52,female,31.2,0,no,No,Tier 2,25042
+46,male,26.62,1,no,No,Tier 1,20691
+46,female,48.07,2,no,Type 2,Tier 2,27708
+63,female,26.22,0,no,Type 2,Tier 2,49066
+59,female,36.765,1,yes,Type 2,Tier 2,69204
+52,male,26.4,3,no,Type 2,Tier 2,31872
+28,female,33.4,0,no,No,Tier 1,11236
+29,male,29.64,1,no,No,Tier 1,10623
+25,male,45.54,2,yes,Type 2,Tier 3,15503
+22,female,28.82,0,no,No,Tier 2,7019
+25,male,26.8,3,no,No,Tier 1,9080
+18,male,22.99,0,no,No,Tier 2,6000
+19,male,27.7,0,yes,No,Tier 3,7956
+47,male,25.41,1,yes,Type 2,Tier 1,45189
+31,male,34.39,3,yes,No,Tier 3,14011
+48,female,28.88,1,no,Type 2,Tier 1,31332
+36,male,27.55,3,no,No,Tier 1,13978
+53,female,22.61,3,yes,No,Tier 2,35515
+56,female,37.51,2,no,No,Tier 2,29296
+28,female,33,2,no,No,Tier 3,8304
+57,female,38,2,no,No,Tier 3,25898
+29,male,33.345,2,no,No,Tier 3,8636
+28,female,27.5,2,no,No,Tier 2,8881
+30,female,33.33,1,no,Type 2,Tier 2,14794
+58,male,34.865,0,no,Type 2,Tier 3,37707
+41,female,33.06,2,no,No,Tier 2,16267
+50,male,26.6,0,no,No,Tier 2,21048
+19,female,24.7,0,no,No,Tier 1,7176
+43,male,35.97,3,yes,Type 2,Tier 1,42490
+49,male,35.86,0,no,No,Tier 3,18924
+27,female,31.4,0,yes,Type 2,Tier 3,16768
+52,male,33.25,0,no,Type 2,Tier 3,29800
+50,male,32.205,0,no,Type 2,Tier 2,32414
+54,male,32.775,0,no,Type 2,Tier 1,43608
+44,female,27.645,0,no,No,Tier 1,19130
+32,male,37.335,1,no,No,Tier 2,11429
+34,male,25.27,1,no,No,Tier 2,11238
+26,female,29.64,4,no,No,Tier 3,6979
+34,male,30.8,0,yes,Type 2,Tier 3,22066
+57,male,40.945,0,no,No,Tier 2,30468
+29,male,27.2,0,no,No,Tier 3,7851
+40,male,34.105,1,no,No,Tier 3,13295
+27,female,23.21,1,no,No,Tier 2,8540
+45,male,36.48,2,yes,No,Tier 3,24263
+64,female,33.8,1,yes,Type 2,Tier 2,84197
+52,male,36.7,0,no,Type 2,Tier 1,40318
+61,female,36.385,1,yes,No,Tier 2,53465
+52,male,27.36,0,yes,No,Tier 3,29027
+61,female,31.16,0,no,No,Tier 1,40989
+56,female,28.785,0,no,No,Tier 1,30628
+43,female,35.72,2,no,No,Tier 1,20234
+64,male,34.5,0,no,Type 2,Tier 1,64551
+60,male,25.74,0,no,No,Tier 3,26483
+62,male,27.55,1,no,Type 2,Tier 3,40102
+50,male,32.3,1,yes,No,Tier 2,34730
+46,female,27.72,1,no,No,Tier 1,20691
+24,female,27.6,0,no,No,Tier 2,7592
+62,male,30.02,0,no,No,Tier 2,37069
+60,female,27.55,0,no,Type 2,Tier 1,50162
+63,male,36.765,0,no,No,Tier 2,38552
+49,female,41.47,4,no,Type 2,Tier 2,31168
+34,female,29.26,3,no,No,Tier 3,9552
+33,male,35.75,2,no,Type 2,Tier 3,14145
+46,male,33.345,1,no,No,Tier 1,22760
+36,female,29.92,1,no,No,Tier 2,12155
+19,male,27.835,0,no,No,Tier 3,5304
+57,female,23.18,0,no,No,Tier 2,27698
+50,female,25.6,0,no,No,Tier 3,17891
+30,female,27.7,0,no,No,Tier 3,8165
+33,male,35.245,0,no,Type 2,Tier 1,19137
+18,female,38.28,0,no,No,Tier 1,7590
+46,male,27.6,0,no,Type 2,Tier 3,21411
+46,male,43.89,3,no,No,Tier 1,22760
+47,male,29.83,3,no,Type 2,Tier 2,26197
+23,male,41.91,0,no,No,Tier 3,6826
+18,female,20.79,0,no,No,Tier 2,6000
+48,female,32.3,2,no,Type 2,Tier 2,29969
+35,male,30.5,1,no,No,Tier 3,10928
+19,female,21.7,0,yes,No,Tier 2,9360
+21,female,26.4,1,no,Type 1,Tier 2,10124
+21,female,21.89,2,no,No,Tier 3,5737
+49,female,30.78,1,no,Type 2,Tier 2,31168
+56,female,32.3,3,no,No,Tier 3,24902
+42,female,24.985,2,no,No,Tier 3,13073
+44,male,32.015,2,no,Type 2,Tier 1,29461
+18,male,30.4,3,no,Type 2,Tier 1,10626
+61,female,21.09,0,no,Type 2,Tier 1,52169
+57,female,22.23,0,no,No,Tier 1,31853
+42,female,33.155,1,no,No,Tier 1,19456
+26,male,32.9,2,yes,No,Tier 3,11517
+20,male,33.33,0,no,No,Tier 1,8210
+23,female,28.31,0,yes,No,Tier 2,10950
+39,female,24.89,3,yes,No,Tier 3,17433
+24,male,40.15,0,yes,No,Tier 1,14406
+64,female,30.115,3,no,Type 2,Tier 3,47711
+62,male,31.46,1,no,Type 2,Tier 2,51897
+27,female,17.955,2,yes,No,Tier 1,14731
+55,male,30.685,0,yes,Type 2,Tier 3,50283
+55,male,33,0,no,Type 2,Tier 3,33521
+35,female,43.34,2,no,No,Tier 3,10928
+44,male,22.135,2,no,No,Tier 3,14140
+19,male,34.4,0,no,No,Tier 3,5834
+58,female,39.05,0,no,No,Tier 2,31687
+50,male,25.365,2,no,No,Tier 1,24205
+26,female,22.61,0,no,No,Tier 3,6979
+24,female,30.21,3,no,No,Tier 3,7098
+48,male,35.625,4,no,Type 2,Tier 3,25474
+19,female,37.43,0,no,No,Tier 2,6864
+48,male,31.445,1,no,No,Tier 2,21406
+49,male,31.35,1,no,No,Tier 3,18924
+46,female,32.3,2,no,No,Tier 2,19791
+46,male,19.855,0,no,Type 2,Tier 3,21411
+43,female,34.4,3,no,No,Tier 3,14956
+21,male,31.02,0,no,No,Tier 2,7424
+64,male,25.6,2,no,Type 2,Tier 3,43375
+18,female,38.17,0,no,No,Tier 3,5610
+51,female,20.6,0,no,No,Tier 1,25173
+47,male,47.52,1,no,Type 2,Tier 3,24494
+64,female,32.965,0,no,Type 2,Tier 2,56131
+49,male,32.3,3,no,No,Tier 3,18924
+31,male,20.4,0,no,No,Tier 2,9990
+52,female,38.38,2,no,Type 2,Tier 3,29800
+33,female,24.31,0,no,No,Tier 2,10806
+47,female,23.6,1,no,No,Tier 1,21519
+38,male,21.12,3,no,No,Tier 3,11175
+32,male,30.03,1,no,No,Tier 1,13143
+19,male,17.48,0,no,No,Tier 2,6240
+44,female,20.235,1,yes,No,Tier 3,21209
+26,female,17.195,2,yes,No,Tier 3,10469
+25,male,23.9,5,no,Type 1,Tier 2,11843
+19,female,35.15,0,no,Type 2,Tier 3,8168
+43,female,35.64,1,no,No,Tier 2,17595
+52,male,34.1,0,no,Type 2,Tier 2,35059
+36,female,22.6,2,yes,No,Tier 2,18232
+64,male,39.16,1,no,No,Tier 3,34080
+63,female,26.98,0,yes,No,Tier 3,44685
+64,male,33.88,0,yes,Type 2,Tier 3,71567
+61,male,35.86,0,yes,No,Tier 3,45445
+40,male,32.775,1,yes,Type 2,Tier 1,37774
+25,male,30.59,0,no,Type 2,Tier 2,12159
+48,male,30.2,2,no,Type 2,Tier 1,34464
+45,male,24.31,5,no,No,Tier 2,17300
+38,female,27.265,1,no,No,Tier 2,13147
+18,female,29.165,0,no,No,Tier 3,5100
+21,female,16.815,1,no,No,Tier 2,6749
+27,female,30.4,3,no,Type 1,Tier 1,16205
+19,male,33.1,0,no,Type 2,Tier 1,11052
+29,female,20.235,2,no,Type 2,Tier 3,10991
+42,male,26.9,0,no,No,Tier 3,13073
+60,female,30.5,0,no,No,Tier 1,39413
+31,male,28.595,1,no,No,Tier 1,11488
+60,male,33.11,3,no,Type 2,Tier 3,40784
+22,male,31.73,0,no,No,Tier 1,8879
+35,male,28.9,3,no,No,Tier 3,9934
+52,female,46.75,5,no,No,Tier 3,21286
+26,male,29.45,0,no,No,Tier 1,9443
+31,female,32.68,1,no,No,Tier 1,12637
+33,female,33.5,0,yes,No,Tier 3,15155
+18,male,43.01,0,no,No,Tier 2,6600
+59,female,36.52,1,no,Type 2,Tier 2,46136
+56,male,26.695,1,yes,Type 2,Tier 3,47540
+45,female,33.1,0,no,Type 2,Tier 3,22646
+60,male,29.64,0,no,No,Tier 3,26483
+56,female,25.65,0,no,No,Tier 3,22638
+40,female,29.6,0,no,No,Tier 2,14220
+35,male,38.6,1,no,No,Tier 1,14784
+39,male,29.6,4,no,No,Tier 3,11622
+30,male,24.13,1,no,No,Tier 2,9606
+24,male,23.4,0,no,No,Tier 2,7592
+20,male,29.735,0,no,No,Tier 3,5516
+32,male,46.53,2,no,No,Tier 1,13143
+59,male,37.4,0,no,No,Tier 2,32954
+55,female,30.14,2,no,No,Tier 1,32394
+57,female,30.495,0,no,Type 2,Tier 2,42655
+56,male,39.6,0,no,No,Tier 1,33690
+40,female,33,3,no,Type 2,Tier 1,25183
+49,female,36.63,3,no,No,Tier 1,25602
+42,male,30,0,yes,No,Tier 3,19610
+62,female,38.095,2,no,Type 2,Tier 3,44112
+56,male,25.935,0,no,Type 2,Tier 2,37286
+19,male,25.175,0,no,No,Tier 3,5304
+30,female,28.38,1,yes,No,Tier 2,14409
+60,female,28.7,1,no,No,Tier 2,31157
+56,female,33.82,2,no,No,Tier 3,24902
+28,female,24.32,1,no,No,Tier 1,10213
+18,female,24.09,1,no,No,Tier 3,5100
+27,male,32.67,0,no,Type 2,Tier 1,15124
+18,female,30.115,0,no,No,Tier 3,5610
+19,female,29.8,0,no,No,Tier 1,7176
+47,female,33.345,0,no,No,Tier 3,17496
+54,male,25.1,3,yes,No,Tier 2,36935
+61,male,28.31,1,yes,No,Tier 3,41313
+24,male,28.5,0,yes,No,Tier 1,13096
+25,male,35.625,0,no,Type 2,Tier 2,12159
+21,male,36.85,0,no,No,Tier 3,6310
+23,male,32.56,0,no,No,Tier 2,8030
+63,male,41.325,3,no,Type 2,Tier 3,45876
+49,male,37.51,2,no,Type 2,Tier 3,26493
+18,female,31.35,0,no,Type 2,Tier 2,9240
+51,female,39.5,1,no,Type 2,Tier 3,28654
+48,male,34.3,3,no,Type 2,Tier 2,29969
+31,female,31.065,0,no,No,Tier 3,9341
+54,female,21.47,3,no,No,Tier 1,28318
+19,male,28.7,0,no,No,Tier 2,6240
+44,female,38.06,0,yes,Type 2,Tier 3,32662
+53,male,31.16,1,no,Type 2,Tier 3,30993
+19,female,32.9,0,no,Type 2,Tier 2,9610
+61,female,25.08,0,no,No,Tier 3,27543
+18,female,25.08,0,no,No,Tier 2,6000
+61,male,43.4,0,no,Type 2,Tier 1,57386
+21,male,25.7,4,yes,No,Tier 2,10124
+20,male,27.93,0,no,No,Tier 2,6490
+31,female,23.6,2,no,No,Tier 2,9990
+45,male,28.7,2,no,No,Tier 1,19895
+44,female,23.98,2,no,No,Tier 3,14140
+62,female,39.2,0,no,No,Tier 3,31509
+29,male,34.4,0,yes,No,Tier 3,12955
+43,male,26.03,0,no,No,Tier 2,15995
+51,male,23.21,1,yes,Type 2,Tier 2,45970
+19,male,30.25,0,yes,No,Tier 3,8752
+38,female,28.93,1,no,No,Tier 3,11175
+37,male,30.875,3,no,No,Tier 1,15991
+22,male,31.35,1,no,No,Tier 3,6563
+21,male,23.75,2,no,No,Tier 3,5737
+24,female,25.27,0,no,No,Tier 3,6453
+57,female,28.7,0,no,No,Tier 3,23543
+56,male,32.11,1,no,No,Tier 3,24902
+27,male,33.66,0,no,No,Tier 2,9394
+51,male,22.42,0,no,No,Tier 3,18606
+19,male,30.4,0,no,Type 1,Tier 3,8752
+39,male,28.3,1,yes,No,Tier 1,23585
+58,male,35.7,0,no,No,Tier 1,36440
+20,male,35.31,1,no,Type 2,Tier 2,9994
+45,male,30.495,2,no,No,Tier 3,16176
+35,female,31,1,no,No,Tier 3,10928
+31,male,30.875,0,no,Type 2,Tier 1,17693
+50,female,27.36,0,no,Type 2,Tier 2,29468
+32,female,44.22,0,no,No,Tier 2,11429
+51,female,33.915,0,no,Type 2,Tier 3,28654
+38,female,37.73,0,no,Type 2,Tier 3,17209
+42,male,26.07,1,yes,No,Tier 3,19610
+18,female,33.88,0,no,Type 2,Tier 2,9240
+19,female,30.59,2,no,Type 2,Tier 2,9610
+51,female,25.8,1,no,No,Tier 2,21890
+46,male,39.425,1,no,Type 2,Tier 1,31864
+18,male,25.46,0,no,No,Tier 3,5100
+57,male,42.13,1,yes,No,Tier 3,38847
+62,female,31.73,0,no,Type 2,Tier 3,44112
+59,male,29.7,2,no,Type 2,Tier 3,35651
+37,male,36.19,0,no,No,Tier 2,13905
+64,male,40.48,0,no,Type 2,Tier 3,47711
+38,male,28.025,1,no,No,Tier 3,11175
+33,female,38.9,3,no,No,Tier 3,10103
+46,female,30.2,2,no,No,Tier 1,22760
+46,female,28.05,1,no,Type 1,Tier 2,26988
+53,male,31.35,0,no,No,Tier 1,29951
+34,female,38,3,no,Type 2,Tier 3,14710
+20,female,31.79,2,no,No,Tier 3,6068
+63,female,36.3,0,no,No,Tier 1,44335
+54,female,47.41,0,yes,Type 2,Tier 3,48349
+54,male,30.21,0,no,No,Tier 3,23023
+49,male,25.84,2,yes,Type 2,Tier 2,42501
+28,male,35.435,0,no,Type 2,Tier 1,15729
+54,female,46.7,2,no,Type 2,Tier 3,32232
+25,female,28.595,0,no,No,Tier 2,7896
+43,female,46.2,0,yes,Type 2,Tier 3,31406
+63,male,30.8,0,no,No,Tier 2,38552
+32,female,28.93,0,no,No,Tier 3,8832
+62,male,21.4,0,no,No,Tier 2,33699
+52,female,31.73,2,no,No,Tier 2,25042
+25,female,41.325,0,no,No,Tier 3,7382
+28,male,23.8,2,no,No,Tier 2,8881
+46,male,33.44,1,no,Type 2,Tier 1,31864
+34,male,34.21,0,no,No,Tier 1,14216
+35,female,34.105,3,yes,Type 2,Tier 3,22948
+19,male,35.53,0,no,No,Tier 3,5834
+46,female,19.95,2,no,No,Tier 3,15293
+54,female,32.68,0,no,Type 1,Tier 1,46723
+27,male,30.5,0,no,No,Tier 1,10803
+50,male,44.77,1,no,Type 2,Tier 1,37276
+18,female,32.12,2,no,Type 2,Tier 2,9240
+19,female,30.495,0,no,No,Tier 2,6864
+38,female,40.565,1,no,Type 2,Tier 2,20246
+41,male,30.59,2,no,Type 1,Tier 2,24401
+49,female,31.9,5,no,Type 2,Tier 3,26493
+48,male,40.565,2,yes,Type 2,Tier 2,44953
+31,female,29.1,0,no,No,Tier 2,9990
+18,female,37.29,1,no,No,Tier 3,5610
+30,female,43.12,2,no,No,Tier 2,10567
+62,female,36.86,1,no,Type 2,Tier 3,44112
+57,female,34.295,2,no,Type 2,Tier 3,36257
+58,female,27.17,0,no,No,Tier 3,24485
+22,male,26.84,0,no,No,Tier 1,8072
+31,female,38.095,1,yes,No,Tier 3,14011
+52,male,30.2,1,no,No,Tier 2,25042
+25,female,23.465,0,no,No,Tier 2,7896
+59,male,25.46,1,no,Type 2,Tier 2,41942
+19,male,30.59,0,no,No,Tier 3,5834
+39,male,45.43,2,no,No,Tier 2,15040
+32,female,23.65,1,no,No,Tier 2,10390
+19,male,20.7,0,no,No,Tier 3,5304
+33,female,28.27,1,no,No,Tier 1,12427
+21,male,20.235,3,no,No,Tier 1,7761
+34,female,30.21,1,yes,No,Tier 1,21324
+61,female,35.91,0,no,Type 2,Tier 1,57386
+38,female,30.69,1,no,No,Tier 1,16630
+58,female,29,0,no,No,Tier 1,33127
+47,male,19.57,1,no,No,Tier 3,15905
+20,male,31.13,2,no,Type 2,Tier 1,11493
+21,female,21.85,1,yes,No,Tier 2,10124
+41,male,40.26,0,no,No,Tier 3,13827
+46,female,33.725,1,no,Type 2,Tier 2,27708
+42,female,29.48,2,no,No,Tier 3,13073
+34,female,33.25,1,no,No,Tier 1,14216
+43,male,32.6,2,no,Type 1,Tier 1,30351
+52,female,37.525,2,no,No,Tier 1,28798
+18,female,39.16,0,no,Type 2,Tier 1,10626
+51,male,31.635,0,no,Type 2,Tier 2,33711
+56,female,25.3,0,no,Type 2,Tier 1,42879
+64,female,39.05,3,no,Type 2,Tier 1,64551
+19,female,28.31,0,yes,No,Tier 1,10764
+51,female,34.1,0,no,Type 2,Tier 2,33711
+27,female,25.175,0,no,No,Tier 1,9821
+59,female,23.655,0,yes,No,Tier 2,44938
+28,male,26.98,2,no,Type 2,Tier 2,12434
+30,male,37.8,2,yes,Type 2,Tier 3,18862
+47,female,29.37,1,no,No,Tier 1,21519
+38,female,34.8,2,no,No,Tier 3,12292
+18,female,33.155,0,no,No,Tier 3,5610
+34,female,19,3,no,No,Tier 1,12924
+20,female,33,0,no,No,Tier 3,6068
+47,female,36.63,1,yes,Type 1,Tier 3,39365
+56,female,28.595,0,no,No,Tier 1,30628
+49,male,25.6,2,yes,No,Tier 2,30358
+19,female,33.11,0,yes,No,Tier 3,8752
+55,female,37.1,0,no,No,Tier 3,23944
+30,male,31.4,1,no,No,Tier 1,12152
+37,male,34.1,4,yes,No,Tier 1,23987
+49,female,21.3,1,no,Type 2,Tier 2,28334
+18,male,33.535,0,yes,No,Tier 2,9900
+59,male,28.785,0,no,No,Tier 3,25464
+29,female,26.03,0,no,No,Tier 2,9237
+36,male,28.88,3,no,No,Tier 2,12155
+33,male,42.46,1,no,No,Tier 3,10103
+58,male,38,0,no,No,Tier 1,36440
+44,female,38.95,0,yes,Type 2,Tier 2,38426
+53,male,36.1,1,no,No,Tier 3,22137
+24,male,29.3,0,no,No,Tier 3,6453
+29,female,35.53,0,no,Type 2,Tier 2,14225
+40,male,22.705,2,no,No,Tier 2,14220
+51,male,39.7,1,no,Type 2,Tier 1,38768
+64,male,38.19,0,no,No,Tier 2,40094
+19,female,24.51,1,no,No,Tier 2,6240
+35,female,38.095,2,no,No,Tier 1,14784
+39,male,26.41,0,yes,No,Tier 2,20509
+56,male,33.66,4,no,No,Tier 2,29296
+33,male,42.4,5,no,No,Tier 1,13669
+42,male,28.31,3,yes,No,Tier 2,23070
+61,male,33.915,0,no,Type 2,Tier 1,57386
+23,female,34.96,3,no,No,Tier 2,8030
+43,male,35.31,2,no,No,Tier 1,20234
+48,male,30.78,3,no,No,Tier 3,18195
+39,male,26.22,1,no,No,Tier 2,13673
+40,female,23.37,3,no,Type 2,Tier 3,16921
+18,male,28.5,0,no,No,Tier 3,5100
+58,female,32.965,0,no,Type 2,Tier 2,44361
+49,female,42.68,2,no,Type 1,Tier 1,38403
+53,female,39.6,1,no,Type 2,Tier 2,36462
+48,female,31.13,0,no,No,Tier 2,21406
+45,female,36.3,2,no,No,Tier 3,16176
+59,female,35.2,0,no,No,Tier 2,32954
+52,female,25.3,2,yes,No,Tier 1,39271
+26,female,42.4,1,no,No,Tier 2,9033
+27,male,33.155,2,no,No,Tier 2,9394
+48,female,35.91,1,no,Type 2,Tier 3,25474
+57,female,28.785,4,no,Type 2,Tier 2,38777
+37,male,46.53,3,no,No,Tier 2,13905
+57,female,23.98,1,no,No,Tier 3,23543
+32,female,31.54,1,no,Type 2,Tier 3,13601
+18,male,33.66,0,no,No,Tier 1,7590
+64,female,22.99,0,yes,No,Tier 1,62874
+43,male,38.06,2,yes,Type 2,Tier 1,42490
+49,male,28.7,1,no,No,Tier 1,23275
+40,female,32.775,2,yes,No,Tier 1,26981
+62,male,32.015,0,yes,No,Tier 1,63943
+40,female,29.81,1,no,No,Tier 2,14220
+30,male,31.57,3,no,No,Tier 1,12152
+29,female,31.16,0,no,Type 2,Tier 3,12091
+36,male,29.7,0,no,No,Tier 1,13978
+41,female,31.02,0,no,Type 2,Tier 2,22774
+44,female,43.89,2,yes,No,Tier 2,27447
+45,male,21.375,0,no,No,Tier 3,14705
+55,female,40.81,3,no,Type 2,Tier 1,45353
+60,male,31.35,3,yes,No,Tier 2,51409
+56,male,36.1,3,no,Type 2,Tier 3,34863
+49,female,23.18,2,no,Type 2,Tier 3,24084
+21,female,17.4,1,no,No,Tier 3,5737
+19,male,20.3,0,no,No,Tier 2,6240
+39,male,35.3,2,yes,No,Tier 1,25944
+53,male,24.32,0,no,No,Tier 3,20125
+33,female,18.5,1,no,No,Tier 3,9185
+53,male,26.41,2,no,No,Tier 2,23677
+42,male,26.125,2,no,No,Tier 2,15380
+40,male,41.69,0,no,No,Tier 2,15641
+47,female,24.1,1,no,No,Tier 3,15905
+27,male,31.13,1,yes,No,Tier 1,16205
+21,male,27.36,0,no,No,Tier 2,6749
+47,male,36.2,1,no,Type 2,Tier 2,28816
+20,male,32.395,1,no,No,Tier 2,7139
+24,male,23.655,0,no,No,Tier 1,8731
+27,female,34.8,1,no,Type 2,Tier 1,15124
+26,female,40.185,0,no,No,Tier 3,7678
+53,female,32.3,2,no,Type 2,Tier 2,36462
+41,male,35.75,1,yes,Type 2,Tier 2,34161
+56,male,33.725,0,no,Type 2,Tier 1,47167
+23,female,39.27,2,no,No,Tier 2,8030
+21,female,34.87,0,no,Type 1,Tier 2,11136
+50,female,44.745,0,no,No,Tier 1,26626
+53,male,41.47,0,no,Type 2,Tier 2,36462
+34,female,26.41,1,no,No,Tier 1,12924
+47,female,29.545,1,no,No,Tier 1,21519
+33,female,32.9,2,no,No,Tier 3,10103
+51,female,38.06,0,yes,Type 2,Tier 2,50567
+49,male,28.69,3,no,Type 1,Tier 3,25804
+31,female,30.495,3,no,Type 2,Tier 2,15385
+36,female,27.74,0,no,No,Tier 3,10332
+18,male,35.2,1,no,Type 2,Tier 3,7854
+50,female,23.54,2,no,No,Tier 2,21048
+43,female,30.685,2,no,No,Tier 2,17595
+20,male,40.47,0,no,No,Tier 2,7139
+24,female,22.6,0,no,No,Tier 2,7592
+60,male,28.9,0,no,No,Tier 3,26483
+49,female,22.61,1,no,No,Tier 3,17203
+60,male,24.32,1,no,No,Tier 3,26483
+51,female,36.67,2,no,Type 2,Tier 1,38768
+58,female,33.44,0,no,Type 2,Tier 3,37707
+51,female,40.66,0,no,Type 2,Tier 3,28654
+53,male,36.6,3,no,No,Tier 1,29951
+62,male,37.4,0,no,Type 2,Tier 1,59682
+19,male,35.4,0,no,No,Tier 3,5834
+50,female,27.075,1,no,No,Tier 2,21048
+30,female,39.05,3,yes,No,Tier 3,13472
+41,male,28.405,1,no,No,Tier 1,17006
+29,female,21.755,1,yes,No,Tier 3,11777
+18,female,40.28,0,no,No,Tier 1,7590
+41,female,36.08,1,no,No,Tier 1,18707
+35,male,24.42,3,yes,No,Tier 1,20161
+53,male,21.4,1,no,No,Tier 3,20125
+24,female,30.1,3,no,No,Tier 3,7098
+48,female,27.265,1,no,Type 2,Tier 2,27245
+59,female,32.1,3,no,No,Tier 2,32954
+49,female,34.77,1,no,Type 2,Tier 3,26493
+37,female,38.39,0,yes,No,Tier 2,20858
+26,male,23.7,2,no,No,Tier 3,6979
+23,male,31.73,3,yes,No,Tier 2,12045
+29,male,35.5,2,yes,Type 2,Tier 2,21337
+45,male,24.035,2,no,Type 2,Tier 2,24220
+27,male,29.15,0,yes,No,Tier 2,12810
+53,male,34.105,0,yes,Type 2,Tier 3,46489
+31,female,26.62,0,no,Type 2,Tier 2,13987
+50,male,26.41,0,no,Type 2,Tier 1,33888
+50,female,30.115,1,no,Type 2,Tier 3,27552
+34,male,27,2,no,No,Tier 2,11238
+19,male,21.755,0,no,No,Tier 2,6240
+47,female,36,1,no,Type 2,Tier 3,24494
+28,male,30.875,0,no,Type 2,Tier 3,11625
+37,female,26.4,0,yes,Type 2,Tier 1,30528
+21,male,28.975,0,no,No,Tier 3,5737
+64,male,37.905,0,no,Type 1,Tier 3,51120
+58,female,22.77,0,no,Type 2,Tier 2,40329
+24,male,33.63,4,no,No,Tier 1,9604
+31,male,27.645,2,no,No,Tier 3,8492
+39,female,22.8,3,no,No,Tier 3,11622
+47,female,27.83,0,yes,No,Tier 2,28068
+30,male,37.43,3,no,No,Tier 3,8982
+18,male,38.17,0,yes,Type 2,Tier 3,11781
+22,female,34.58,2,no,Type 2,Tier 1,12430
+23,male,35.2,1,no,No,Tier 2,8030
+33,male,27.1,1,yes,Type 2,Tier 1,26096
+27,male,26.03,0,no,No,Tier 3,7259
+45,female,25.175,2,no,Type 1,Tier 1,29842
+57,female,31.825,0,no,Type 1,Tier 2,45702
+47,male,32.3,1,no,Type 2,Tier 3,24494
+42,female,29,1,no,No,Tier 3,13073
+64,female,39.7,0,no,Type 2,Tier 2,56131
+38,female,19.475,2,no,No,Tier 3,11175
+61,male,36.1,3,no,No,Tier 1,40989
+53,female,26.7,2,no,No,Tier 3,20125
+44,female,36.48,0,no,Type 2,Tier 1,29461
+19,female,28.88,0,yes,No,Tier 2,9360
+41,male,34.2,2,no,No,Tier 3,13827
+51,male,33.33,3,no,No,Tier 1,27691
+40,male,32.3,2,no,Type 2,Tier 1,25183
+45,male,39.805,0,no,Type 1,Tier 3,24263
+35,male,34.32,3,no,Type 2,Tier 3,15299
+53,male,28.88,0,no,No,Tier 3,20125
+30,male,24.4,3,yes,Type 1,Tier 3,18372
+18,male,41.14,0,no,Type 2,Tier 2,9240
+51,male,35.97,1,no,Type 2,Tier 2,33711
+50,female,27.6,1,yes,No,Tier 2,31573
+31,female,29.26,1,no,No,Tier 1,11488
+35,female,27.7,3,no,Type 2,Tier 3,13908
+60,male,36.955,0,no,Type 2,Tier 2,47981
+21,male,36.86,0,no,No,Tier 2,7424
+29,male,22.515,3,no,Type 2,Tier 2,12931
+62,female,29.92,0,no,Type 2,Tier 3,40102
+39,female,41.8,0,no,Type 2,Tier 1,24214
+19,male,27.6,0,no,No,Tier 2,6240
+22,female,23.18,0,no,No,Tier 2,7019
+53,male,20.9,0,yes,Type 2,Tier 3,42263
+39,female,31.92,2,no,No,Tier 1,17296
+27,male,28.5,0,yes,No,Tier 3,10888
+30,male,44.22,2,no,No,Tier 3,8982
+30,female,22.895,1,no,Type 2,Tier 2,13449
+58,female,33.1,0,no,No,Tier 3,26934
+33,male,24.795,0,yes,No,Tier 3,13777
+42,female,26.18,1,no,No,Tier 3,13073
+64,female,35.97,0,no,No,Tier 1,46108
+21,male,22.3,1,no,No,Tier 2,6749
+18,female,42.24,0,yes,Type 2,Tier 3,11781
+23,male,26.51,0,no,No,Tier 2,7300
+45,female,35.815,0,no,No,Tier 3,16176
+40,female,41.42,1,no,No,Tier 3,13295
+19,female,36.575,0,no,No,Tier 3,5834
+18,male,30.14,0,no,Type 1,Tier 2,9900
+25,male,25.84,1,no,No,Tier 1,9080
+46,female,30.8,3,no,No,Tier 3,16822
+33,female,42.94,3,no,Type 2,Tier 3,14145
+54,male,21.01,2,no,No,Tier 1,28318
+28,male,22.515,2,no,No,Tier 3,7549
+36,male,34.43,2,no,Type 2,Tier 3,15911
+20,female,31.46,0,no,No,Tier 2,7139
+24,female,24.225,0,no,No,Tier 2,7592
+23,male,37.1,3,no,Type 2,Tier 2,11242
+47,female,26.125,1,yes,Type 2,Tier 1,45189
+33,female,35.53,0,yes,Type 2,Tier 2,24961
+45,male,33.7,1,no,Type 2,Tier 3,22646
+26,male,17.67,0,no,No,Tier 1,9443
+18,female,31.13,0,no,No,Tier 2,6600
+44,female,29.81,2,no,No,Tier 2,16635
+60,male,24.32,0,no,No,Tier 2,31157
+64,female,31.825,2,no,Type 2,Tier 3,47711
+56,male,31.79,2,yes,No,Tier 2,43944
+36,male,28.025,1,yes,No,Tier 2,18232
+41,male,30.78,3,yes,Type 2,Tier 3,29037
+39,male,21.85,1,no,No,Tier 2,13673
+63,male,33.1,0,no,No,Tier 1,44335
+36,female,25.84,0,no,No,Tier 2,12155
+28,female,23.845,2,no,No,Tier 1,10213
+58,male,34.39,0,no,No,Tier 1,36440
+36,male,33.82,1,no,Type 2,Tier 2,18719
+42,male,35.97,2,no,Type 2,Tier 2,23685
+36,male,31.5,0,no,No,Tier 3,11364
+56,female,28.31,0,no,No,Tier 2,26633
+35,female,23.465,2,no,No,Tier 2,11687
+59,female,31.35,0,no,No,Tier 3,28011
+21,male,31.1,0,no,No,Tier 1,8538
+59,male,24.7,0,no,No,Tier 3,25464
+23,female,32.78,2,yes,No,Tier 1,13852
+57,female,29.81,0,yes,Type 2,Tier 3,49441
+53,male,30.495,0,no,Type 2,Tier 1,41931
+60,female,32.45,0,yes,Type 2,Tier 2,71972
+51,female,34.2,1,no,Type 2,Tier 1,38768
+23,male,50.38,1,no,No,Tier 3,6826
+27,female,24.1,0,no,No,Tier 2,8540
+55,male,32.775,0,no,Type 2,Tier 2,39437
+37,female,30.78,0,yes,No,Tier 1,23987
+61,male,32.3,2,no,Type 2,Tier 3,42416
+46,female,35.53,0,yes,No,Tier 1,34140
+53,female,23.75,2,no,No,Tier 3,20125
+49,female,23.845,3,yes,No,Tier 1,34912
+20,female,29.6,0,no,No,Tier 1,7463
+48,female,33.11,0,yes,Type 2,Tier 1,51696
+25,male,24.13,0,yes,No,Tier 2,11843
+25,female,32.23,1,no,No,Tier 2,8685
+57,male,28.1,0,no,No,Tier 1,31853
+37,female,47.6,2,yes,No,Tier 3,17729
+38,female,28,3,no,No,Tier 2,13147
+55,female,33.535,2,no,Type 2,Tier 2,39437
+36,female,19.855,0,no,No,Tier 2,12155
+51,male,25.4,0,no,Type 2,Tier 2,30646
+40,male,29.9,2,no,No,Tier 2,14220
+18,male,37.29,0,no,No,Tier 1,7590
+57,male,43.7,1,no,Type 2,Tier 1,49053
+61,male,23.655,0,no,Type 2,Tier 3,38559
+25,female,24.3,3,no,No,Tier 3,6712
+50,male,36.2,0,no,Type 2,Tier 2,32414
+26,female,29.48,1,no,No,Tier 2,8211
+42,male,24.86,0,no,No,Tier 3,13073
+43,male,30.1,1,no,No,Tier 2,17595
+44,male,21.85,3,no,No,Tier 1,19130
+23,female,28.12,0,no,No,Tier 1,8395
+49,female,27.1,1,no,No,Tier 3,17203
+33,male,33.44,5,no,No,Tier 3,10103
+41,male,28.8,1,no,No,Tier 1,17006
+37,female,29.5,2,no,No,Tier 1,14537
+22,male,34.8,3,no,No,Tier 1,8879
+23,male,27.36,1,no,No,Tier 3,6205
+21,female,22.135,0,no,No,Tier 1,7761
+51,female,37.05,3,yes,Type 2,Tier 1,58152
+25,male,26.695,4,no,No,Tier 3,6712
+32,male,28.93,1,yes,No,Tier 1,17923
+57,male,28.975,0,yes,No,Tier 3,35315
+36,female,30.02,0,no,Type 1,Tier 1,23064
+22,male,39.5,0,no,No,Tier 1,8879
+57,male,33.63,1,no,Type 2,Tier 1,49053
+64,female,26.885,0,yes,Type 1,Tier 3,69708
+36,female,29.04,4,no,No,Tier 3,10332
+54,male,24.035,0,no,No,Tier 3,20930
+47,male,38.94,2,yes,Type 1,Tier 2,46312
+62,male,32.11,0,no,No,Tier 3,31509
+61,female,44,0,no,Type 2,Tier 1,57386
+43,female,20.045,2,yes,No,Tier 2,23993
+19,male,25.555,1,no,No,Tier 3,5304
+18,female,40.26,0,no,Type 2,Tier 1,10626
+19,female,22.515,0,no,Type 1,Tier 1,10764
+49,male,22.515,0,no,No,Tier 1,23275
+60,male,40.92,0,yes,Type 1,Tier 1,88680
+26,male,27.265,3,no,No,Tier 1,9443
+49,male,36.85,0,no,No,Tier 2,22263
+60,female,35.1,0,no,Type 1,Tier 2,51409
+26,female,29.355,2,no,No,Tier 3,6979
+27,male,32.585,3,no,No,Tier 3,7985
+44,female,32.34,1,no,Type 2,Tier 2,25618
+63,male,39.8,3,no,No,Tier 2,38552
+32,female,24.6,0,yes,No,Tier 2,15585
+22,male,28.31,1,no,No,Tier 2,7019
+18,male,31.73,0,yes,No,Tier 2,9900
+59,female,26.695,3,no,No,Tier 3,25464
+44,female,27.5,1,no,No,Tier 2,16635
+33,male,24.605,2,no,No,Tier 2,10806
+24,female,33.99,0,no,No,Tier 2,8351
+43,female,26.885,0,yes,Type 1,Tier 2,35989
+45,male,22.895,0,yes,No,Tier 3,22058
+61,female,28.2,0,no,Type 2,Tier 3,38559
+35,female,34.21,1,no,Type 2,Tier 1,20699
+62,female,25,0,no,No,Tier 3,28644
+62,female,33.2,0,no,Type 2,Tier 2,51897
+38,male,31,1,no,No,Tier 3,12292
+34,male,35.815,0,no,Type 2,Tier 3,14710
+43,male,23.2,0,no,No,Tier 2,15995
+50,male,32.11,2,no,No,Tier 1,26626
+19,female,23.4,2,no,No,Tier 2,6240
+57,female,20.1,1,no,No,Tier 2,27698
+62,female,39.16,0,no,Type 2,Tier 3,44112
+41,male,34.21,1,no,Type 2,Tier 2,22774
+26,male,46.53,1,no,No,Tier 1,10388
+39,female,32.5,1,no,No,Tier 3,12784
+46,male,25.8,5,no,No,Tier 3,15293
+45,female,35.3,0,no,Type 2,Tier 2,26642
+32,male,37.18,2,no,No,Tier 1,13143
+59,female,27.5,0,no,No,Tier 2,29958
+44,male,29.735,2,no,No,Tier 1,19130
+39,female,24.225,5,no,No,Tier 3,11622
+18,male,26.18,2,no,No,Tier 1,6900
+53,male,29.48,0,no,No,Tier 2,23677
+18,male,23.21,0,no,No,Tier 2,6000
+50,female,46.09,1,no,No,Tier 2,23153
+18,female,40.185,0,no,No,Tier 3,5610
+19,male,22.61,0,no,No,Tier 3,5304
+62,male,39.93,0,no,No,Tier 1,42629
+56,female,35.8,1,no,No,Tier 1,33690
+42,male,35.8,2,no,No,Tier 1,19456
+37,male,34.2,1,yes,Type 2,Tier 3,24821
+42,male,31.255,0,no,Type 2,Tier 3,20132
+25,male,29.7,3,yes,No,Tier 2,11843
+57,male,18.335,0,no,No,Tier 3,23543
+51,male,42.9,2,yes,Type 2,Tier 3,42982
+30,female,28.405,1,no,No,Tier 1,11047
+44,male,30.2,2,yes,No,Tier 3,23330
+34,male,27.835,1,yes,No,Tier 2,16857
+31,male,39.49,1,no,Type 2,Tier 2,15385
+54,male,30.8,1,yes,Type 2,Tier 2,56881
+24,male,26.79,1,no,No,Tier 1,8731
+43,male,34.96,1,yes,No,Tier 1,30351
+48,male,36.67,1,no,No,Tier 3,18195
+19,female,39.615,1,no,No,Tier 1,7894
+29,female,25.9,0,no,No,Tier 3,7851
+63,female,35.2,1,no,Type 2,Tier 1,62068
+46,male,24.795,3,no,No,Tier 2,17992
+52,male,36.765,2,no,No,Tier 2,25042
+35,male,27.1,1,no,No,Tier 2,11687
+51,male,24.795,2,yes,Type 2,Tier 3,39074
+44,male,25.365,1,no,No,Tier 2,16635
+21,male,25.745,2,no,No,Tier 2,6749
+39,female,34.32,5,no,No,Tier 2,15040
+50,female,28.16,3,no,Type 2,Tier 3,25048
+34,female,23.56,0,no,No,Tier 3,9552
+22,female,20.235,0,no,No,Tier 3,5966
+19,female,40.5,0,no,Type 2,Tier 1,11052
+26,male,35.42,0,no,No,Tier 1,10388
+29,male,22.895,0,yes,No,Tier 2,13855
+48,male,40.15,0,no,Type 2,Tier 2,29969
+26,male,29.15,1,no,No,Tier 1,9443
+45,female,39.995,3,no,No,Tier 2,19030
+36,female,29.92,0,no,No,Tier 2,12155
+54,male,25.46,1,no,No,Tier 2,24624
+34,male,21.375,0,no,No,Tier 3,9552
+31,male,25.9,3,yes,No,Tier 1,17234
+27,female,30.59,1,no,Type 2,Tier 1,15124
+20,male,30.115,5,no,Type 2,Tier 3,8495
+44,female,25.8,1,no,No,Tier 2,16635
+43,male,30.115,3,no,No,Tier 3,14956
+45,female,27.645,1,no,No,Tier 2,17300
+34,male,34.675,0,no,No,Tier 1,14216
+24,female,20.52,0,yes,No,Tier 3,9680
+26,female,19.8,1,no,No,Tier 3,6979
+38,female,27.835,2,no,No,Tier 3,11175
+50,female,31.6,2,no,Type 2,Tier 2,32414
+38,male,28.27,1,no,No,Tier 2,13147
+27,female,20.045,3,yes,Type 2,Tier 2,17934
+39,female,23.275,3,no,No,Tier 1,15724
+39,female,34.1,3,no,No,Tier 3,12784
+63,female,36.85,0,no,No,Tier 1,44335
+33,female,36.29,3,no,Type 2,Tier 3,14145
+36,female,26.885,0,no,No,Tier 2,12155
+30,male,22.99,2,yes,No,Tier 1,16570
+24,male,32.7,0,yes,Type 2,Tier 2,17537
+24,male,25.8,0,no,Type 2,Tier 3,9035
+48,male,29.6,0,no,Type 2,Tier 3,23158
+47,male,19.19,1,no,No,Tier 3,15905
+29,male,31.73,2,no,Type 2,Tier 3,12091
+28,male,29.26,2,no,No,Tier 3,7549
+47,male,28.215,3,yes,No,Tier 3,23858
+25,male,24.985,2,no,No,Tier 1,9080
+51,male,27.74,1,no,No,Tier 2,21890
+48,female,22.8,0,no,Type 2,Tier 1,31332
+43,male,20.13,2,yes,No,Tier 3,20394
+61,female,33.33,4,no,No,Tier 3,30297
+48,male,32.3,1,no,No,Tier 1,24617
+38,female,27.6,0,no,No,Tier 3,11175
+59,male,25.46,0,no,Type 2,Tier 3,35651
+19,female,24.605,1,no,No,Tier 1,7176
+26,female,34.2,2,no,Type 2,Tier 2,12646
+54,female,35.815,3,no,Type 2,Tier 3,32232
+21,female,32.68,2,no,Type 2,Tier 1,11953
+51,male,37,0,no,No,Tier 3,20467
+22,female,31.02,3,yes,No,Tier 2,11582
+47,male,36.08,1,yes,No,Tier 3,26244
+18,male,23.32,1,no,No,Tier 3,5100
+47,female,45.32,1,no,Type 2,Tier 3,24494
+21,female,34.6,0,no,No,Tier 2,7424
+19,male,26.03,1,yes,No,Tier 3,7956
+23,male,18.715,0,no,No,Tier 3,6205
+54,male,31.6,0,no,Type 2,Tier 2,37920
+37,female,17.29,2,no,No,Tier 3,10745
+46,female,23.655,1,yes,Type 2,Tier 1,43452
+55,female,35.2,0,yes,Type 2,Tier 2,59156
+30,female,27.93,0,no,No,Tier 1,11047
+18,male,21.565,0,yes,Type 2,Tier 1,14490
+61,male,38.38,0,no,Type 2,Tier 1,57386
+54,female,23,3,no,No,Tier 3,20930
+22,male,37.07,2,yes,Type 2,Tier 2,16214
+45,female,30.495,1,yes,No,Tier 3,24263
+22,male,28.88,0,no,No,Tier 1,8072
+19,male,27.265,2,no,No,Tier 2,6240
+35,female,28.025,0,yes,No,Tier 2,17531
+18,male,23.085,0,no,No,Tier 3,5100
+20,male,30.685,0,yes,No,Tier 2,10708
+28,female,25.8,0,no,No,Tier 3,7549
+55,male,35.245,1,no,No,Tier 3,23944
+43,female,24.7,2,yes,No,Tier 3,20394
+43,female,25.08,0,no,No,Tier 1,18394
+22,male,52.58,1,yes,No,Tier 1,13319
+25,female,22.515,1,no,No,Tier 3,6712
+49,male,30.9,0,yes,Type 2,Tier 1,53765
+44,female,36.955,1,no,No,Tier 3,15553
+64,male,26.41,0,no,No,Tier 2,36449
+49,male,29.83,1,no,No,Tier 3,17203
+47,male,29.8,3,yes,No,Tier 3,23858
+27,female,21.47,0,no,No,Tier 3,7259
+55,male,27.645,0,no,No,Tier 2,25609
+48,female,28.9,0,no,No,Tier 3,16541
+45,female,31.79,0,no,No,Tier 2,19030
+24,female,39.49,0,no,No,Tier 2,8351
+32,male,33.82,1,no,No,Tier 3,9715
+24,male,32.01,0,no,No,Tier 3,7098
+57,male,27.94,1,no,No,Tier 3,23543
+59,male,41.14,1,yes,No,Tier 3,42016
+36,male,28.595,3,no,No,Tier 2,12155
+29,female,25.6,4,no,No,Tier 2,9237
+42,female,25.3,1,no,No,Tier 3,13073
+48,male,37.29,2,no,No,Tier 1,24617
+39,male,42.655,0,no,Type 2,Tier 1,24214
+63,male,21.66,1,no,No,Tier 2,35047
+54,female,31.9,1,no,Type 2,Tier 2,37920
+37,male,37.07,1,yes,Type 2,Tier 2,29201
+63,male,31.445,0,no,Type 2,Tier 1,62068
+21,male,31.255,0,no,No,Tier 1,8538
+54,female,28.88,2,no,No,Tier 1,28318
+60,female,18.335,0,no,No,Tier 3,26483
+32,female,29.59,1,no,Type 2,Tier 2,14546
+47,female,32,1,no,Type 2,Tier 2,28816
+21,male,26.03,0,no,No,Tier 3,5737
+28,male,31.68,0,yes,No,Tier 1,16852
+63,male,33.66,3,no,No,Tier 3,32769
+18,male,21.78,2,no,No,Tier 3,5100
+32,male,27.835,1,no,No,Tier 1,11948
+38,male,19.95,1,no,No,Tier 2,13147
+32,male,31.5,1,no,Type 2,Tier 3,13601
+62,female,30.495,2,no,Type 2,Tier 3,44112
+39,female,18.3,5,yes,No,Tier 2,20509
+55,male,28.975,0,no,No,Tier 3,21768
+57,male,31.54,0,no,No,Tier 1,35038
+52,male,47.74,1,no,Type 2,Tier 3,29800
+56,male,22.1,0,no,No,Tier 1,30628
+47,male,36.19,0,yes,No,Tier 3,26244
+55,female,29.83,0,no,No,Tier 3,21768
+23,male,32.7,3,no,No,Tier 3,6826
+22,female,30.4,0,yes,Type 2,Tier 2,16214
+50,female,33.7,4,no,No,Tier 1,26626
+18,female,31.35,4,no,Type 2,Tier 1,10626
+51,female,34.96,2,yes,No,Tier 1,41537
+22,male,33.77,0,no,No,Tier 1,8879
+52,female,30.875,0,no,No,Tier 3,21286
+25,female,33.99,1,no,Type 2,Tier 2,12159
+33,female,19.095,2,yes,No,Tier 1,18639
+53,male,28.6,3,no,No,Tier 3,20125
+29,male,38.94,1,no,No,Tier 3,8636
+58,male,36.08,0,no,Type 2,Tier 3,37707
+37,male,29.8,0,no,No,Tier 3,10745
+54,female,31.24,0,no,No,Tier 1,31149
+49,female,29.925,0,no,No,Tier 2,20239
+50,female,26.22,2,no,No,Tier 3,17891
+26,male,30,1,no,Type 1,Tier 3,10469
+45,male,20.35,3,no,No,Tier 1,19895
+54,female,32.3,1,no,No,Tier 3,23023
+38,male,38.39,3,yes,Type 2,Tier 1,34924
+48,female,25.85,3,yes,Type 2,Tier 1,46997
+28,female,26.315,3,no,No,Tier 2,8881
+23,male,24.51,0,no,No,Tier 2,7300
+55,male,32.67,1,no,No,Tier 2,28169
+41,male,29.64,5,no,No,Tier 1,17006
+25,male,33.33,2,yes,No,Tier 3,11074
+33,male,35.75,1,yes,No,Tier 2,17829
+30,female,19.95,3,no,Type 1,Tier 1,16570
+23,female,31.4,0,yes,No,Tier 3,10238
+46,male,38.17,2,no,Type 2,Tier 3,23552
+53,female,36.86,3,yes,Type 2,Tier 3,46489
+27,female,32.395,1,no,Type 2,Tier 3,11178
+23,female,42.75,1,yes,No,Tier 3,10238
+63,female,25.08,0,no,No,Tier 2,35047
+55,male,29.9,0,no,No,Tier 1,29450
+35,female,35.86,2,no,No,Tier 2,12856
+34,male,32.8,1,no,No,Tier 2,12362
+19,female,18.6,0,no,No,Tier 2,6240
+39,female,23.87,5,no,No,Tier 3,11622
+27,male,45.9,2,no,No,Tier 2,9394
+57,male,40.28,0,no,Type 2,Tier 1,49053
+52,female,18.335,0,no,Type 2,Tier 1,36653
+28,male,33.82,0,no,Type 2,Tier 3,11625
+50,female,28.12,3,no,Type 1,Tier 1,36309
+44,female,25,1,no,No,Tier 3,14140
+26,female,22.23,0,no,No,Tier 2,8211
+33,male,30.25,0,no,Type 2,Tier 2,16641
+19,female,32.49,0,yes,No,Tier 2,10296
+50,male,37.07,1,no,Type 2,Tier 3,27552
+41,female,32.6,3,no,No,Tier 2,16267
+52,female,24.86,0,no,No,Tier 3,19351
+39,male,32.34,2,no,Type 2,Tier 2,21056
+50,male,32.3,2,no,Type 2,Tier 2,32414
+52,male,32.775,3,no,Type 2,Tier 3,29800
+60,male,32.8,0,yes,Type 2,Tier 3,61176
+20,female,31.92,0,no,No,Tier 3,6068
+55,male,21.5,1,no,No,Tier 3,21768
+42,male,34.1,0,no,Type 2,Tier 3,20132
+18,female,30.305,0,no,Type 2,Tier 3,7854
+58,female,36.48,0,no,No,Tier 3,26934
+43,female,32.56,3,yes,Type 2,Tier 3,31406
+35,female,35.815,1,no,No,Tier 3,10928
+48,female,27.93,4,no,No,Tier 3,16541
+36,female,22.135,3,no,No,Tier 3,10332
+19,male,44.88,0,yes,No,Tier 1,11840
+23,female,23.18,2,no,No,Tier 3,6205
+20,female,30.59,0,no,No,Tier 3,6068
+32,female,41.1,0,no,No,Tier 1,13143
+43,female,34.58,1,no,No,Tier 3,14956
+34,male,42.13,2,no,No,Tier 1,14216
+30,male,38.83,1,no,No,Tier 2,10567
+18,female,28.215,0,no,No,Tier 3,5100
+41,female,28.31,1,no,No,Tier 1,17006
+35,female,26.125,0,no,No,Tier 3,9934
+57,male,40.37,0,no,Type 2,Tier 3,36257
+29,female,24.6,2,no,No,Tier 2,9237
+32,male,35.2,2,no,No,Tier 1,13143
+37,female,34.105,1,no,Type 2,Tier 2,19467
+18,male,27.36,1,yes,No,Tier 3,7650
+43,female,26.7,2,yes,No,Tier 3,20394
+56,female,41.91,0,no,Type 2,Tier 3,34863
+38,male,29.26,2,no,No,Tier 2,13147
+29,male,32.11,2,no,No,Tier 3,8636
+22,female,27.1,0,no,No,Tier 2,7019
+52,female,24.13,1,yes,Type 1,Tier 3,43540
+40,female,27.4,1,no,No,Tier 1,16353
+23,female,34.865,0,no,No,Tier 3,6826
+31,male,29.81,0,yes,No,Tier 2,14986
+42,female,41.325,1,no,Type 2,Tier 3,20132
+24,female,29.925,0,no,No,Tier 2,7592
+25,female,30.3,0,no,No,Tier 3,7382
+48,female,27.36,1,no,No,Tier 3,16541
+23,female,28.49,1,yes,No,Tier 1,12592
+45,male,23.56,2,no,No,Tier 3,14705
+20,male,35.625,3,yes,No,Tier 3,9102
+62,female,32.68,0,no,Type 2,Tier 1,59682
+43,female,25.27,1,yes,No,Tier 2,23993
+23,female,28,0,no,No,Tier 3,6205
+31,female,32.775,2,no,Type 2,Tier 1,17693
+41,female,21.755,1,no,No,Tier 2,14788
+58,female,32.395,1,no,Type 2,Tier 2,44361
+48,female,36.575,0,no,Type 2,Tier 3,25474
+31,female,21.755,0,no,No,Tier 1,11488
+19,female,27.93,3,no,Type 2,Tier 3,7426
+19,female,30.02,0,yes,No,Tier 3,8752
+41,male,33.55,0,no,No,Tier 3,13827
+40,male,29.355,1,no,No,Tier 3,12087
+31,female,25.8,2,no,No,Tier 1,11488
+37,male,24.32,2,no,No,Tier 3,10745
+46,male,40.375,2,no,No,Tier 1,22760
+22,male,32.11,0,no,No,Tier 1,8879
+51,male,32.3,1,no,No,Tier 2,24079
+18,female,27.28,3,yes,Type 2,Tier 2,12600
+35,male,17.86,1,no,No,Tier 3,9934
+59,female,34.8,2,no,No,Tier 3,28011
+36,male,33.4,2,yes,Type 2,Tier 2,28078
+37,female,25.555,1,yes,No,Tier 2,18962
+59,male,37.1,1,no,Type 2,Tier 3,39216
+36,male,30.875,1,no,No,Tier 2,13370
+39,male,34.1,2,no,No,Tier 2,15040
+18,male,21.47,0,no,No,Tier 1,6900
+52,female,33.3,2,no,Type 2,Tier 3,29800
+27,female,31.255,1,no,Type 2,Tier 3,11178
+18,male,39.14,0,no,No,Tier 1,7590
+40,male,25.08,0,no,No,Tier 1,16353
+29,male,37.29,2,no,Type 2,Tier 3,12091
+46,female,34.6,1,yes,Type 2,Tier 3,35328
+38,female,30.21,3,no,Type 2,Tier 2,20246
+30,female,21.945,1,no,No,Tier 3,8165
+40,male,24.97,2,no,No,Tier 1,16353
+50,male,25.3,0,no,No,Tier 2,21048
+20,female,24.42,0,yes,Type 2,Tier 3,11584
+41,male,23.94,1,no,No,Tier 2,14788
+33,female,39.82,1,no,No,Tier 3,10103
+38,male,16.815,2,no,No,Tier 2,13147
+42,male,37.18,2,no,No,Tier 2,16918
+56,male,34.43,0,no,No,Tier 3,24902
+58,male,30.305,0,no,No,Tier 2,31687
+52,male,34.485,3,yes,Type 2,Tier 3,44701
+20,female,21.8,0,yes,No,Tier 1,11194
+54,female,24.605,3,no,No,Tier 1,28318
+58,male,23.3,0,no,No,Tier 1,33127
+45,female,27.83,2,no,No,Tier 3,14705
+26,male,31.065,0,no,No,Tier 2,9033
+63,female,21.66,0,no,No,Tier 3,29790
+58,female,28.215,0,no,No,Tier 2,28806
+37,male,22.705,3,no,No,Tier 3,10745
+25,female,42.13,1,no,Type 2,Tier 1,13983
+52,male,41.8,2,yes,Type 2,Tier 3,44701
+64,male,36.96,2,yes,Type 2,Tier 3,71567
+22,female,21.28,3,no,No,Tier 3,5966
+28,female,33.11,0,no,Type 2,Tier 3,11625
+18,male,33.33,0,no,No,Tier 3,5610
+28,male,24.3,5,no,No,Tier 3,7549
+45,female,25.7,3,no,No,Tier 1,19895
+33,male,29.4,4,no,No,Tier 1,12427
+18,female,39.82,0,no,No,Tier 3,5610
+32,male,33.63,1,yes,Type 2,Tier 3,20401
+24,male,29.83,0,yes,No,Tier 3,9680
+19,male,19.8,0,no,No,Tier 2,6240
+20,male,27.3,0,yes,No,Tier 1,11194
+40,female,29.3,4,no,Type 1,Tier 1,24528
+34,female,27.72,0,no,No,Tier 3,9552
+42,female,37.9,0,no,Type 2,Tier 2,23685
+51,female,36.385,3,no,Type 2,Tier 1,38768
+54,female,27.645,1,no,Type 2,Tier 2,34473
+55,male,37.715,3,no,No,Tier 1,32394
+52,female,23.18,0,no,No,Tier 2,22766
+32,female,20.52,0,no,No,Tier 2,10390
+28,male,37.1,1,no,No,Tier 3,8304
+41,female,28.05,1,no,No,Tier 2,14788
+43,female,29.9,1,no,Type 1,Tier 2,23993
+49,female,33.345,2,no,Type 2,Tier 1,35843
+64,male,23.76,0,yes,No,Tier 1,62874
+55,female,30.5,0,no,Type 2,Tier 2,39437
+24,male,31.065,0,yes,Type 2,Tier 2,17537
+20,female,33.3,0,no,No,Tier 3,6068
+45,male,27.5,3,no,No,Tier 2,17300
+26,male,33.915,1,no,No,Tier 3,7678
+25,female,34.485,0,no,Type 2,Tier 3,10335
+43,male,25.52,5,no,No,Tier 3,13596
+35,male,27.61,1,no,No,Tier 1,13440
+26,male,27.06,0,yes,No,Tier 2,12317
+57,male,23.7,0,no,Type 2,Tier 1,44594
+22,female,30.4,0,no,Type 2,Tier 1,12430
+32,female,29.735,0,no,No,Tier 3,8832
+39,male,29.925,1,yes,No,Tier 1,23585
+25,female,26.79,2,no,No,Tier 2,7896
+48,female,33.33,0,no,Type 2,Tier 3,25474
+47,female,27.645,2,yes,No,Tier 3,23858
+18,female,21.66,0,yes,No,Tier 2,9000
+18,male,30.03,1,no,No,Tier 1,7590
+61,male,36.3,1,yes,Type 2,Tier 2,74851
+47,female,24.32,0,no,No,Tier 2,18712
+28,female,17.29,0,no,Type 1,Tier 1,15320
+36,female,25.9,1,no,No,Tier 2,12155
+20,male,39.4,2,yes,Type 2,Tier 1,17240
+44,male,34.32,1,no,Type 2,Tier 1,29461
+38,female,19.95,2,no,No,Tier 2,13147
+19,male,34.9,0,yes,No,Tier 1,11840
+21,male,23.21,0,no,No,Tier 2,6749
+46,male,25.745,3,no,Type 1,Tier 3,22940
+58,male,25.175,0,no,No,Tier 3,24485
+20,male,22,1,no,No,Tier 1,7463
+18,male,26.125,0,no,No,Tier 1,6900
+28,female,26.51,2,no,No,Tier 1,10213
+33,male,27.455,2,no,No,Tier 3,9185
+19,female,25.745,1,no,Type 2,Tier 3,7426
+45,male,30.36,0,yes,Type 2,Tier 1,45957
+62,male,30.875,3,yes,Type 2,Tier 3,66168
+25,female,20.8,1,no,No,Tier 1,9080
+43,male,27.8,0,yes,No,Tier 2,23993
+42,male,24.605,2,yes,No,Tier 3,19610
+24,female,27.72,0,no,No,Tier 3,6453
+29,female,21.85,0,yes,No,Tier 3,11777
+32,male,28.12,4,yes,No,Tier 3,13247
+25,female,30.2,0,yes,No,Tier 2,13028
+41,male,32.2,2,no,No,Tier 3,13827
+42,male,26.315,1,no,No,Tier 1,17687
+33,female,26.695,0,no,No,Tier 3,9185
+34,male,42.9,1,no,Type 1,Tier 2,18543
+19,female,34.7,2,yes,No,Tier 3,8752
+30,female,23.655,3,yes,Type 2,Tier 2,20173
+18,male,28.31,1,no,No,Tier 3,5100
+19,female,20.6,0,no,No,Tier 2,6240
+18,male,53.13,0,no,Type 2,Tier 3,7854
+35,male,39.71,4,no,No,Tier 1,14784
+39,female,26.315,2,no,No,Tier 1,15724
+31,male,31.065,3,no,No,Tier 1,12637
+62,male,26.695,0,yes,No,Tier 1,58131
+62,male,38.83,0,no,Type 2,Tier 3,44112
+42,female,40.37,2,yes,No,Tier 1,29184
+31,male,25.935,1,no,No,Tier 3,8492
+61,male,33.535,0,no,No,Tier 2,35643
+42,female,32.87,0,no,No,Tier 1,19456
+51,male,30.03,1,no,Type 2,Tier 3,28654
+23,female,24.225,2,no,No,Tier 3,6205
+52,male,38.6,2,no,No,Tier 2,25042
+57,female,25.74,2,no,No,Tier 2,27698
+23,female,33.4,0,no,No,Tier 3,6826
+52,female,44.7,3,no,No,Tier 1,28798
+50,male,30.97,3,no,Type 2,Tier 3,27552
+18,female,31.92,0,no,Type 2,Tier 3,7854
+18,female,36.85,0,no,No,Tier 3,5610
+21,female,25.8,0,no,No,Tier 1,7761
+61,female,29.07,0,yes,Type 2,Tier 3,57839
